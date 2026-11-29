@@ -41,22 +41,21 @@ Major contributors
 
 CURRENT TASKS:
 --------------
-1. Names from Edge (About 80 left from Edge, proceeding at a rate of roughly 20/day) ETA: early December.
-2. Evidence URLs (About 160 left, proceeding at a rate of roughly 15/day.) ETA: early-mid December
+1. Evidence URLs (About 140 left. About 15/day before Edge was done) ETA: early December
+2. Update maps. ETA: probably today or tomorrow
 
-To do (Critical):
+To do (Top Priority, daily effort):
 -----------------
 1. Throw this on as many desks as possible
-2. Update maps (South Korea)
-3. Create the most unholy clickbait possible to promote this site
+2. Create the most unholy clickbait possible to promote this site
 
-To do (Important but not Critical):
+To do (Average Priority, weekly effort):
+-----------------
+1. Department-level distinction (possibly relevant for prospective grad students, but except in Mathematics a grad student should research their advisor before applying to a school anyway.)
+2. Clean up professor notes (Right now the notes are less-than-lucid.)
+
+To do (Maybe eventually):
 ----------------------------
-1. Department-level distinction (relevant for prospective grad students)
-2. Clean up mentioned professor notes (It's sloppy, but not as important as missing names or links.)
-3. Roughly 50 profile URLs (Lots of odd cases.)
-
-Probably doomed
----------------
-1. Revise media packet to be journalist-friendly (we tried)
+1. Roughly 50 profile URLs (Lots of odd cases. Useful but every one of these eats up huge piles of time.)
+2. Rework the Media Packet (This is for journalists, and will become useful if there's a second drop, but otherwise not).
 
