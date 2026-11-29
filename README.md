@@ -51,8 +51,9 @@ To do (Top Priority, daily effort):
 
 To do (Average Priority, weekly effort):
 -----------------
-1. Department-level distinction (possibly relevant for prospective grad students, but except in Mathematics a grad student should research their advisor before applying to a school anyway.)
+1. Department-level distinction (relevant for most prospective grad students, relevant for the universities which score between 1 and 99.)
 2. Clean up professor notes (Right now the notes are less-than-lucid.)
+3. Current institute distinction (relevant for the universities which score between 1 and 9 which have had professors move on.)
 
 To do (Maybe eventually):
 ----------------------------
