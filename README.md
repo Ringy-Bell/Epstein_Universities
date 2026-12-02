@@ -49,8 +49,7 @@ Major contributors
 
 CURRENT TASKS:
 --------------
-1. Evidence URLs (100 left. Expecting a pace of 20/day) ETA: Dec 7th
-2. Update maps. ETA: A few days
+1. Evidence URLs (60 left. Expecting a pace of 20/day) ETA: Dec 5th
 
 OUTSOURCED:
 -----------
