@@ -4,7 +4,7 @@ MIT,United States,Massachusetts,5,2047
 Columbia University,United States,New York,4,764
 Stanford,United States,California,5,816
 Caltech,United States,California,4,673
-Princeton,United States,New Jersey,5,640
+Princeton,United States,New Jersey,5,639
 "University of California, Berkeley",United States,California,4,612
 Arizona State University,United States,Arizona,5,553
 University of Chicago,United States,Illinois,4,420
@@ -265,7 +265,7 @@ Babes-Bolyai Univeresity,Romania,,2,1
 University of Belgrade,Serbia,,2,1
 Nanyang Technological University,Singapore,,2,1
 Seoul National University,South Korea,,2,1
-University of Valencia,Spain,,2,1
+University of Valencia,Spain,,Err:504,Err:504
 Umea University,Sweden,,2,1
 Uppsala University,Sweden,,2,1
 University of Lausanne,Switzerland,,2,1
