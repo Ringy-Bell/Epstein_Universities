@@ -208,7 +208,7 @@ Emory University,United States,Georgia,2,2
 University of California,United States,California,2,2
 "University of California, Merced",United States,California,2,2
 "University of California, Riverside",United States,California,2,2
-"University of California, Santa Cruz",United States,California,2,2
+"University of California, Santa Cruz",United States,California,2,1
 University of North Carolina at Chapel Hill,United States,North Carolina,2,2
 Washington State University,United States,Washington,2,2
 University of Liverpool,United Kingdom,,2,2
@@ -216,7 +216,7 @@ Melbourne University,Australia,,2,2
 Royal Melbourne Institute of Technology,Australia,,2,1
 Swinburne University of Technology,Australia,,2,1
 University of Queensland,Australia,,2,1
-"Institute of Science and Technology, Austria",Austria,,2,1
+"Institute of Science and Technology, Austria",Austria,,0,0
 Medical University of Vienna,Austria,,2,1
 University of Salzburg,Austria,,2,1
 Vienna University of Technology,Austria,,2,1
