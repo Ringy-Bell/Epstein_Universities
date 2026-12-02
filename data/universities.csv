@@ -1,6 +1,6 @@
 University,Country,State,Level,Total
-Harvard,United States,Massachusetts,5,2119
-MIT,United States,Massachusetts,5,2048
+Harvard,United States,Massachusetts,5,2118
+MIT,United States,Massachusetts,5,2047
 Columbia University,United States,New York,4,764
 Stanford,United States,California,5,816
 Caltech,United States,California,4,673
@@ -8,7 +8,7 @@ Princeton,United States,New Jersey,5,640
 "University of California, Berkeley",United States,California,4,612
 Arizona State University,United States,Arizona,5,553
 University of Chicago,United States,Illinois,4,420
-Yale,United States,Connecticut,5,398
+Yale,United States,Connecticut,5,397
 University of Cambridge,United Kingdom,,4,364
 Cornell,United States,New York,4,334
 New College of the Humanities,United Kingdom,,5,300
