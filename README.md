@@ -41,8 +41,9 @@ Major contributors
 
 CURRENT TASKS:
 --------------
-1. Evidence URLs (About 140 left. About 15/day before Edge was done) ETA: early December
+1. Evidence URLs (About 100 left. About 15/day before Edge was done) ETA: early December
 2. Update maps. ETA: probably today or tomorrow
+3. Add some names from IMABS (EFTA02682634 , these need to be double-checked)
 
 To do (Top Priority, daily effort):
 -----------------
