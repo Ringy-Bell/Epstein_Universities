@@ -9,6 +9,13 @@ https://ringy-bell.github.io/Epstein_Universities/ (For most people)
 
 https://drive.proton.me/urls/ESTS10TMQ8#qHKj5Gp2Cwdv (For people running this through code or an AI)
 
+IMPORTANT NOTE:
+---------------
+
+Epstein Files Transparency Act 2 is expected to pass, and this site will have names added to it if there is a second release.
+
+If you are preparing to applying to attend university in the Fall of 2027, it would be extremely wise to delay final decisions until after the next release if at all possible.
+
 Executive Summary
 -----------------
 
@@ -32,6 +39,7 @@ After the initial burst of effort, this project will be maintained when any of t
 2. Substantial new information has been recently released
 3. Bell becomes aware that something serious broke
 
+
 Major contributors
 ------------------
 
@@ -41,14 +49,16 @@ Major contributors
 
 CURRENT TASKS:
 --------------
-1. Evidence URLs (About 100 left. About 15/day before Edge was done) ETA: early December
-2. Update maps. ETA: probably today or tomorrow
-3. Add some names from IMABS (EFTA02682634 , these need to be double-checked)
+1. Evidence URLs (100 left. Expecting a pace of 20/day) ETA: Dec 7th
+2. Update maps. ETA: A few days
+
+OUTSOURCED:
+-----------
+1. Most Promotion Tasks
 
 To do (Top Priority, daily effort):
 -----------------
 1. Throw this on as many desks as possible
-2. Create the most unholy clickbait possible to promote this site
 
 To do (Average Priority, weekly effort):
 -----------------
