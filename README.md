@@ -49,7 +49,7 @@ Major contributors
 
 CURRENT TASKS:
 --------------
-1. Evidence URLs (60 left. Expecting a pace of 20/day) ETA: Dec 5th
+1. Evidence URLs (23 left) ETA: Dec 5th
 
 OUTSOURCED:
 -----------
@@ -62,11 +62,12 @@ To do (Top Priority, daily effort):
 To do (Average Priority, weekly effort):
 -----------------
 1. Department-level distinction (relevant for most prospective grad students, relevant for the universities which score between 1 and 99.)
-2. Clean up professor notes (Right now the notes are less-than-lucid.)
+2. Clean up notes (Right now the notes are less-than-lucid.)
 3. Current institute distinction (relevant for the universities which score between 1 and 9 which have had professors move on.)
+4. Rework the Media Packet.
 
 To do (Maybe eventually):
 ----------------------------
 1. Roughly 50 profile URLs (Lots of odd cases. Useful but every one of these eats up huge piles of time.)
-2. Rework the Media Packet (This is for journalists, and will become useful if there's a second drop, but otherwise not).
+
 
