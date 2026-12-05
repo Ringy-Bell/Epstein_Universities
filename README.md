@@ -49,7 +49,9 @@ Major contributors
 
 CURRENT TASKS:
 --------------
-1. Evidence URLs (23 left) ETA: Dec 5th
+1. Clean up notes (Right now the notes are less-than-lucid.)
+2. Rework the Media Packet.
+
 
 OUTSOURCED:
 -----------
@@ -62,9 +64,7 @@ To do (Top Priority, daily effort):
 To do (Average Priority, weekly effort):
 -----------------
 1. Department-level distinction (relevant for most prospective grad students, relevant for the universities which score between 1 and 99.)
-2. Clean up notes (Right now the notes are less-than-lucid.)
-3. Current institute distinction (relevant for the universities which score between 1 and 9 which have had professors move on.)
-4. Rework the Media Packet.
+2. Current institute distinction (relevant for the universities which score between 1 and 9 which have had professors move on.)
 
 To do (Maybe eventually):
 ----------------------------
