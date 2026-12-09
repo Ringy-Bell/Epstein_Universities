@@ -7,7 +7,7 @@ This work is best viewed at:
 
 https://ringy-bell.github.io/Epstein_Universities/ (For most people)
 
-https://drive.proton.me/urls/ESTS10TMQ8#qHKj5Gp2Cwdv (For people running this through code or an AI)
+https://drive.proton.me/urls/ESTS10TMQ8#qHKj5Gp2Cwdv or https://github.com/Ringy-Bell/Epstein_Universities/raw/refs/heads/main/Ep_Professors_And_Universities.xlsx (For people running this through code or an AI)
 
 IMPORTANT NOTE:
 ---------------
